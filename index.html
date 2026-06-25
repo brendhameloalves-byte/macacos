@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo dos Macacos 🐒</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2e6f40;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            color: #555;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: #2e6f40;
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+
+        .curiosidades {
+            background-color: #e8f5e9;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+            border-left: 5px solid #2e6f40;
+        }
+
+        .curiosidades h2 {
+            color: #2e6f40;
+            margin-bottom: 1rem;
+        }
+
+        .curiosidades ul {
+            list-style-type: square;
+            padding-left: 1.5rem;
+        }
+
+        .curiosidades li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #222;
+            color: white;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mundo dos Macacos 🐵</h1>
+        <p>Descubra o incrível e inteligente universo dos nossos parentes primatas</p>
+    </header>
+
+    <div class="container">
+        <p class="intro">Os macacos são criaturas fascinantes, cheias de energia, inteligência e habilidades sociais complexas. Conheça algumas das espécies mais incríveis do planeta!</p>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=600&q=80" alt="Chimpanzé inteligente">
+                <div class="card-content">
+                    <h3>Chimpanzé</h3>
+                    <p>São um dos animais mais inteligentes do mundo. Eles conseguem criar e usar ferramentas (como gravetos para caçar formigas), têm uma linguagem corporal rica e compartilham cerca de 98% do nosso DNA.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1601758124277-f00d6d0cb7fe?auto=format&fit=crop&w=600&q=80" alt="Mico-leão-dourado nas árvores">
+                <div class="card-content">
+                    <h3>Mico-Leão-Dourado</h3>
+                    <p>Uma joia da fauna brasileira! Esse pequeno primata vive na Mata Atlântica e chama atenção pela sua pelagem cor de fogo. Graças a projetos de conservação, eles estão sendo salvos da extinção.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1570288685280-7802a8f8c4b1?auto=format&fit=crop&w=600&q=80" alt="Gorila imponente">
+                <div class="card-content">
+                    <h3>Gorila</h3>
+                    <p>Embora pareçam gigantes assustadores, os gorilas são herbívoros muito calmos e gentis. Eles vivem em grupos familiares liderados por um macho alfa, conhecido como "costas prateadas".</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="curiosidades">
+            <h2>Fatos Curiosos que você precisa saber:</h2>
+            <ul>
+                <li><strong>Comunicação:</strong> Os macacos usam expressões faciais, sons e gestos para conversar e demonstrar afeto ou alerta dentro do grupo.</li>
+                <li><strong>Higiene e Amizade:</strong> Catar piolhos e limpar o pelo do outro (conhecido como <em>grooming</em>) serve para manter a higiene, mas funciona principalmente para fortalecer os laços de amizade e acalmar o grupo.</li>
+                <li><strong>Identidade única:</strong> Assim como nós temos impressões digitais únicas, os gorilas podem ser identificados individualmente pelo formato único de suas narinas!</li>
+                <li><strong>Cérebro gigante:</strong> Proporcionalmente ao tamanho do corpo, os macacos têm cérebros muito grandes, o que explica sua alta capacidade de resolver problemas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>Criado com 💚 para os amantes da natureza e dos primatas.</p>
+    </footer>
+
+</body>
+</html>
